@@ -1,0 +1,7 @@
+.DS_Store
+.vscode/
+*.o
+*.dylib
+*.exe
+*.out
+Arachnoid_4sem_cpp
